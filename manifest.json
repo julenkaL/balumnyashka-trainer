@@ -2,7 +2,8 @@
   "name": "Балумняшка — тренажёр счёта",
   "short_name": "Балумняшка",
   "description": "Учим малышей считать в игровой форме: фрукты, цифры, пары и шарики!",
-  "start_url": "/",
+  "start_url": "./"
+  "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#4CAF50",
